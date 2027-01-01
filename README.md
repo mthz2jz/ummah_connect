@@ -3,7 +3,7 @@
 # 1. Group Members :
   Izzuddin Nurasheed b. Abd Rashid 2226833 - Responsible for writing section 2 - 5
   Muhammad Danish Hakimi b. Nuar 2224997 - Responsible for section 6 - 8
-  Muhammad Ghaz b. Khairi 2229607 - Responsible for section 9 - 11
+  Muhammad Ghazi b. Khairi 2229607 - Responsible for section 9 - 11
 
 # 2. Group title : Ummah_connect
 
@@ -103,6 +103,31 @@ lib/
 ### Navigation and packages
 - **go_router** with named routes. Logged-out users are redirected to login.
 - **Packages:** provider, go_router, firebase_core, firebase_auth, cloud_firestore, image_picker, intl.
+
+# 9. Data Model
+
+The Entity Relationship Diagram (ERD) illustrates the relationships between users, events, RSVPs and announcements.
+
+![Ummah Connect ERD](diagram/ummah_connect_erd.png)
+
+# 10. Flowchart / Sequence Diagram
+
+The following flowchart illustrates the main application flow, including user authentication, event browsing, event registration, RSVP management and announcement management.
+
+![Ummah Connect Flowchart](diagram/ummah_connect_flowchart.png)
+
+# 11. References
+
+Dart. (2026, August 24). *Dart documentation*. https://dart.dev/guides
+
+Flutter. (2026, November 17). *Flutter documentation*. https://docs.flutter.dev/
+
+Flutter. (2026, November 23). State management options. https://docs.flutter.dev/data-and-backend/state-mgmt/options
+
+Firebase. (2026, December 12). Firebase documentation. https://firebase.google.com/docs
+
+Google. (2026). Material Design 3. https://m3.material.io
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
